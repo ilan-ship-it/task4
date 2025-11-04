@@ -1,0 +1,14 @@
+body{
+     
+     background-image: url('il-tempio-principale.jpg');
+   background-size: cover;
+  background-repeat: no-repeat;
+ 
+  background-position:center;  
+  background-attachment: fixed;
+  
+font-size: larger;
+font-family: cursive;
+font-style: oblique ;
+}
+

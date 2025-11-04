@@ -1,0 +1,12 @@
+body{
+     
+     background-image: url('charminar-landscape.jpg');
+   background-size: cover;
+  background-repeat: no-repeat;
+ 
+  background-position:center;  
+  background-attachment: fixed;
+  
+font-size: larger;
+font-family: cursive;
+font-style: oblique ;}

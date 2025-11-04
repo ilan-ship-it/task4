@@ -1,0 +1,62 @@
+body {
+    
+     background-image: url('ChatGPT Image Nov 2, 2025, 12_08_25 PM.png');
+   background-size: cover;
+  
+  background-position: center;  
+  background-attachment: fixed;
+  
+font-size: larger;
+font-family: cursive;
+font-style: oblique ;
+}
+nav {
+  background-color: #e1d6d600;
+  padding: 15px 0;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+.explore {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.explore h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.places a {
+  display: block;
+  margin: 10px auto;
+  font-size: 1.2em;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+.orange { color: orange; }
+.red { color: red; }
+.green { color: green; }
+.blue { color: blue; }
+.purple { color: purple; }
+.pink { color: pink; }
+
+
+
+
+
